@@ -1,0 +1,6 @@
+{
+  "name": "Vidora",
+  "description": "Download Videos. Enjoy Without Limits. Multi-platform video downloader for TikTok, Facebook, Instagram, and YouTube with AI-powered watermark removal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
